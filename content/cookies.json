@@ -1,0 +1,73 @@
+{
+  "title": "Cookies – Decision Matrix Calculator",
+  "description": "Decision Matrix Calculator sets no cookies of its own: your matrix lives in the open page and disappears when you close the tab.",
+  "h1": "Cookies",
+  "heroText": "Decision Matrix Calculator writes nothing about your matrix into a cookie: it lives in the open page and is gone when you close the tab.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-this-site-sets",
+      "title": "Cookies this site sets",
+      "body": "The calculator needs no cookie at all, and you can check that while you work in the [matrix calculator](/).",
+      "items": [
+        {
+          "title": "No preference cookie",
+          "body": "The tool does not save your last matrix, your criteria weights or your scoring scale entries between visits."
+        },
+        {
+          "title": "No analytics or advertising cookie",
+          "body": "No tracking cookie is placed on the calculator."
+        },
+        {
+          "title": "No sign-in cookie",
+          "body": "There is no account on this site, so there is no session to keep."
+        }
+      ]
+    },
+    {
+      "id": "cookies-the-host-may-set",
+      "title": "Cookies the host may set",
+      "body": "The service that delivers the page can set a cookie it needs in order to serve the site and to block automated abuse.",
+      "items": [
+        {
+          "title": "What it is for",
+          "body": "Delivering the page and protecting it from automated requests, not following you around other sites."
+        },
+        {
+          "title": "Not read here",
+          "body": "Decision Matrix Calculator does not read that cookie and does not use it to identify you."
+        }
+      ]
+    },
+    {
+      "id": "what-is-stored-instead",
+      "title": "What is stored instead",
+      "body": "The only places your matrix exists are the open page and the files you download.",
+      "items": [
+        {
+          "title": "Downloaded files",
+          "body": "A csv export or a printable PDF is a file on your own device, and this site holds no copy of it."
+        },
+        {
+          "title": "Clearing the matrix",
+          "body": "Resetting the matrix empties the page at once, and no copy stays behind."
+        }
+      ]
+    },
+    {
+      "id": "questions-about-cookies",
+      "title": "Questions about cookies",
+      "body": "If a cookie turns up that this page does not describe, write through the [contact form](/contact/) and say which page you were on.",
+      "items": [
+        {
+          "title": "Other pages",
+          "body": "The [terms of use](/terms/) and the privacy policy cover the rest of how the site works."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

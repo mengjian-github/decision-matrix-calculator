@@ -1,0 +1,16 @@
+{
+  "name": "Decision Matrix Calculator",
+  "short_name": "Decision Matrix Calculat",
+  "description": "Free weighted decision matrix calculator in your browser: rank options by weights, with formula, contributions and sensitivity. No sign-up, nothing uploaded.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#154463",
+  "theme_color": "#154463",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

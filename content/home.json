@@ -1,0 +1,459 @@
+{
+  "title": "Decision Matrix Calculator – Free, Weighted & Online",
+  "description": "Use Decision Matrix Calculator free with no sign-up. Weight criteria, score options, see the formula, ranked totals and sensitivity, then export CSV or PDF.",
+  "h1": "Decision Matrix Calculator",
+  "heroText": "Decision Matrix Calculator turns your criteria, weights and scores into a ranked, explainable result for free, with no account and no sign-up. Start with a blank grid or load a sample, then follow the numbers behind the winner.",
+  "ctas": [
+    {
+      "label": "Build my matrix",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Your matrix, ranked",
+      "body": "Build a weighted scoring grid with the alternatives and criteria that matter to your choice. The table recalculates as you edit, keeps the working area compact, and places the ranking beside the inputs it came from.",
+      "items": [
+        {
+          "title": "Shape the comparison",
+          "body": "Add, rename or remove decision alternatives and criteria so the grid reflects your actual shortlist rather than a fixed template. Names can be edited in place whenever a clearer label helps you explain the choice."
+        },
+        {
+          "title": "Set priorities and performance",
+          "body": "Enter a non-negative weight for each criterion and a score from 1 to 10 for every alternative, where higher always means better. The grid shows normalized weights beside the raw entries so you can verify their proportions."
+        },
+        {
+          "title": "Ignore zero weights cleanly",
+          "body": "A criterion given zero weight is excluded from the calculation rather than treated as a small preference. Its scores remain visible for reference, but they add nothing to any alternative's weighted total."
+        },
+        {
+          "title": "Catch invalid entries early",
+          "body": "Negative weights, negative scores, blank score cells and an all-zero weight total are blocked with a specific reason. The ranking waits for complete, valid input instead of filling gaps with assumed values."
+        },
+        {
+          "title": "Rank unrounded values",
+          "body": "Positions are ordered from exact unrounded weighted totals, while displayed figures are rounded for readability. Two results that look identical at the shown precision can therefore still occupy different ranks."
+        },
+        {
+          "title": "Report winners and ties honestly",
+          "body": "A clear winner banner appears when one exact total stands alone at the top. When leading totals are mathematically equal, the result states a tie and shows the joint leaders without inventing a tie-breaker."
+        },
+        {
+          "title": "Read ranked bars",
+          "body": "Horizontal bars give a quick visual comparison of relative totals next to the numeric ranking. Bar lengths summarize the outcome; the underlying figures and contributions remain available for inspection."
+        },
+        {
+          "title": "Start blank or from a sample",
+          "body": "The input area opens empty so your own options are obvious. Choosing Try a sample explicitly loads the vendor comparison or job offer example, which you can then edit freely."
+        },
+        {
+          "title": "Clear or reset deliberately",
+          "body": "Clear empties the current working inputs so you can begin again. Reset restores the example state you loaded, keeping recovery separate from the more destructive clearing action."
+        },
+        {
+          "title": "Never export stale numbers",
+          "body": "Any edit to a name, weight or score marks previously prepared downloads as out of date. Export uses the current valid matrix, so a changed assumption cannot quietly travel inside an old file."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Name options and criteria",
+          "body": "Write the realistic choices down one side and the factors that distinguish them across the top. Remove anything you would not actually consider before assigning importance."
+        },
+        {
+          "title": "Enter weights and scores",
+          "body": "Give larger weights to factors that matter more and score every option on the same direction. Check the displayed normalized weights before interpreting the ranking."
+        },
+        {
+          "title": "Read the winner and inspect why",
+          "body": "Review the ordered bars, then examine criterion contributions and sensitivity below. A narrow lead is an invitation to test assumptions, not a command to stop thinking."
+        }
+      ]
+    },
+    {
+      "id": "answer-and-formula",
+      "title": "Formula and contributions",
+      "body": "Weighted scoring works by multiplying each score by its criterion's normalized weight and summing those products for each alternative. Showing that arithmetic directly supports formula transparency because anyone checking your result can reproduce it by hand.",
+      "items": [
+        {
+          "title": "Weight normalization formula",
+          "body": "For raw weight wᵢ and positive total W of all non-zero weights, normalized weight pᵢ equals wᵢ ÷ W. This keeps relative priorities unchanged while scaling their sum to 1."
+        },
+        {
+          "title": "Weighted total formula",
+          "body": "For option j with score sᵢⱼ on criterion i, the weighted total is Σ(pᵢ × sᵢⱼ). The symbol Σ simply means add the resulting products across every included criterion."
+        },
+        {
+          "title": "Why normalization preserves order",
+          "body": "Dividing every raw weight by the same positive sum multiplies every alternative's total by that same factor. Because all totals share the divisor, their ranking order does not change."
+        },
+        {
+          "title": "Raw weights of 40/30/20/10",
+          "body": "A row such as 40, 30, 20 and 10 already sums to 100, so its normalized weights are 0.40, 0.30, 0.20 and 0.10. Other totals, such as weights entered as 4, 3, 2 and 1, normalize to the identical proportions."
+        },
+        {
+          "title": "Contribution breakdown",
+          "body": "Each contribution is one criterion's score multiplied by its normalized weight. Reading the largest contributions for an option shows exactly which factors earned its position and which dragged it down."
+        },
+        {
+          "title": "Comparing two close contenders",
+          "body": "Subtract one option's contribution from another's criterion by criterion. Positive and negative differences reveal whether a lead comes from one decisive strength or several smaller advantages."
+        },
+        {
+          "title": "Sensitivity analysis meaning",
+          "body": "Sensitivity analysis asks whether the winner survives plausible changes to your weights. It perturbs the stated priorities, recalculates with normalization, and identifies where the leading position changes hands."
+        },
+        {
+          "title": "Rank reversal explained",
+          "body": "A rank reversal occurs when changing an input assumption moves one alternative above another in the order. Here it is traced to specific weight changes rather than treated as a mysterious glitch."
+        },
+        {
+          "title": "Why raw scores can mislead",
+          "body": "A high average across unweighted scores can hide poor performance on your top priority. Applying explicit weights prevents a large number of low-priority points from quietly outweighing what matters most."
+        },
+        {
+          "title": "Higher-is-better direction",
+          "body": "All criteria use the same score direction so arithmetic stays interpretable. If you bring in a factor where a lower number is physically better, convert its meaning into a 1–10 goodness score before entry."
+        },
+        {
+          "title": "A guide for judgment",
+          "body": "As [Atlassian's decision matrix guide](https://www.atlassian.com/work-management/project-management/decision-matrix) notes, the final number works best as a prompt for conversation rather than an automatic verdict. The matrix organizes trade-offs; you still judge whether the criteria are fair."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "How to use it",
+      "body": "A defensible matrix comes from clear criteria and consistent scoring habits before it comes from arithmetic. Use the sequence below to move from a rough shortlist to a result you can explain, export and revisit.",
+      "items": [
+        {
+          "title": "Editable CSV structure",
+          "body": "Keep one header row naming the alternatives, a column for criterion names and weights, and numeric score cells in the expected layout. Correct headers before import if a spreadsheet added extra title rows or notes."
+        },
+        {
+          "title": "Safe spreadsheet exports",
+          "body": "Text that begins with =, +, - or @ can be interpreted as a formula by spreadsheet software. Exports escape formula-like cell content so a label cannot execute unexpectedly when opened."
+        },
+        {
+          "title": "Why escaping matters",
+          "body": "The [OWASP guide to CSV Injection](https://community.owasp.org/attacks/CSV_Injection) explains that untrusted cells beginning with formula characters can run commands or expose spreadsheet data. Escaping protects recipients who open exported files."
+        },
+        {
+          "title": "CSV and PDF serve different jobs",
+          "body": "A CSV preserves data for further work but does not lock layout, while a printable PDF preserves the page view for reading. Pick the format by what the recipient will do next."
+        },
+        {
+          "title": "Keep assumptions beside scores",
+          "body": "A score is easier to defend when you remember why you gave it. Record brief notes alongside your exported file so a future reader understands the evidence behind an 8 versus a 6."
+        },
+        {
+          "title": "Revisit after real changes",
+          "body": "New quotes, revised job terms or updated requirements justify changing inputs. Update only what changed, then compare the new ranking and sensitivity view against what you originally concluded."
+        }
+      ],
+      "steps": [
+        {
+          "title": "List realistic alternatives",
+          "body": "Write down only choices you could genuinely pursue. Three credible options usually produce a clearer comparison than a long list padded with choices you have already ruled out."
+        },
+        {
+          "title": "Choose distinguishing criteria",
+          "body": "Pick factors on which the options actually differ. Vague labels such as good quality are easier to apply when split into concrete concerns like durability, support response or ongoing fees."
+        },
+        {
+          "title": "Allocate weights from priorities",
+          "body": "Decide which factor deserves the largest share, then assign the remaining weights in proportion. Your entries do not have to add to 100 because weight normalization scales them automatically."
+        },
+        {
+          "title": "Score with one reference point",
+          "body": "Before filling a whole row, decide what a high, middle and low score mean for that criterion. Apply those anchors across every option so one person's 8 does not mean another's 5."
+        },
+        {
+          "title": "Load or bring in data",
+          "body": "Start from an empty grid, choose Try a sample for a worked starting point, or use csv import with a compatible editable file. Imported alternatives, criteria, weights and scores become ordinary editable cells."
+        },
+        {
+          "title": "Inspect the flip point",
+          "body": "Once a winner appears, look at sensitivity analysis and nudge your largest assumption. Notice which weight range keeps the current leader ahead and which assumption deserves more research."
+        },
+        {
+          "title": "Export for editing or print",
+          "body": "Choose csv export when you want to continue sorting, annotating or calculating in a spreadsheet. Choose printable PDF export when the ranking, contributions and assumptions need to travel together as a clean handout."
+        },
+        {
+          "title": "Reopen, verify and clean up",
+          "body": "After importing or downloading a file, check its labels and numbers against the on-screen grid. Clear shared workspaces when finished, and delete downloads you no longer want stored on your device."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Vendor example worked",
+      "body": "Three vendors are compared on four illustrative criteria labeled Price, Quality, Support and Delivery, with weights of 40, 30, 20 and 10. The scores below show how each weighted total is assembled and why Vendor C edges ahead.",
+      "items": [
+        {
+          "title": "Vendor A's profile",
+          "body": "Strong price performance gives Vendor A a large opening contribution, but its lower Quality and Delivery marks prevent that single strength from carrying first place."
+        },
+        {
+          "title": "Vendor B's profile",
+          "body": "Vendor B earns the strongest Quality contribution and a solid Delivery contribution, while its middling Price mark holds back an otherwise balanced performance."
+        },
+        {
+          "title": "Why Vendor C leads",
+          "body": "Vendor C combines competitive Price and Quality marks with the highest Support score. No single column explains the win; the combined contribution breakdown does."
+        },
+        {
+          "title": "A narrow top three",
+          "body": "Only one tenth separates adjacent totals in this example. That small gap makes the ranking sensitive to priority changes and worth checking before treating the order as settled."
+        },
+        {
+          "title": "What rounding hides",
+          "body": "The unrounded figures are exact to one decimal place here, so their order is also the displayed order. With longer decimals, ranking still relies on full precision rather than rounded labels."
+        },
+        {
+          "title": "Tie interpretation",
+          "body": "If two vendors produced identical exact totals, neither would be promoted by alphabetical order or input order. A shared position would signal that your stated criteria do not separate them."
+        },
+        {
+          "title": "Sensitivity scenario setup",
+          "body": "In this perturbation, Delivery's raw weight rises from 10 to 20 while the other raw weights stay at 40, 30 and 20. The raw sum becomes 110 and every weight is normalized again."
+        },
+        {
+          "title": "Sensitivity calculation",
+          "body": "Weighted sums out of 110 become 890 for B, 880 for C and 850 for A. Their totals are 8.0909…, 8.0000 and 7.7273… respectively, placing B first, C second and A third."
+        },
+        {
+          "title": "Interpreting the reversal",
+          "body": "A flip under one hypothetical priority change identifies dependence on an assumption rather than prescribing a new weight. Keep your original priorities unless you genuinely value that factor more."
+        }
+      ],
+      "table": {
+        "caption": "Vendor comparison at weights 40/30/20/10",
+        "columns": [
+          "Alternative",
+          "Price (40)",
+          "Quality (30)",
+          "Support (20)",
+          "Delivery (10)",
+          "Weighted total",
+          "Rank"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Vendor A",
+              "9 × 0.40 = 3.60",
+              "7 × 0.30 = 2.10",
+              "8 × 0.20 = 1.60",
+              "6 × 0.10 = 0.60",
+              "7.90",
+              "3"
+            ],
+            "status": "working",
+            "recordKey": "vendor-a-base",
+            "evidenceRefs": [
+              "ev_002",
+              "ev_016"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://decisionmatrixcalculator.com/"
+          },
+          {
+            "cells": [
+              "Vendor B",
+              "7 × 0.40 = 2.80",
+              "9 × 0.30 = 2.70",
+              "8 × 0.20 = 1.60",
+              "9 × 0.10 = 0.90",
+              "8.00",
+              "2"
+            ],
+            "status": "working",
+            "recordKey": "vendor-b-base",
+            "evidenceRefs": [
+              "ev_002",
+              "ev_016"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://decisionmatrixcalculator.com/"
+          },
+          {
+            "cells": [
+              "Vendor C",
+              "8 × 0.40 = 3.20",
+              "8 × 0.30 = 2.40",
+              "9 × 0.20 = 1.80",
+              "7 × 0.10 = 0.70",
+              "8.10",
+              "1"
+            ],
+            "status": "working",
+            "recordKey": "vendor-c-base",
+            "evidenceRefs": [
+              "ev_002",
+              "ev_017"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://decisionmatrixcalculator.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "privacy-and-limits",
+      "title": "Privacy and honest limits",
+      "body": "The matrix runs in your own browser: entries are processed locally, never uploaded to a server, and not logged or replayed by this site. Anonymous use means there is no account profile connecting a matrix to your identity.",
+      "items": [
+        {
+          "title": "What stays on your device",
+          "body": "Option names, criterion labels, weights, scores and notes you enter remain in browser memory or local browser storage used to keep your work available during your visit. No calculation requires sending those values away."
+        },
+        {
+          "title": "Downloads are your copies",
+          "body": "CSV and PDF files are created for download to your device. Once saved, their retention and sharing are under your control, so store confidential procurement or salary comparisons where only intended people can open them."
+        },
+        {
+          "title": "Shared browser caution",
+          "body": "Local browser storage on a shared computer can remain visible to someone using the same browser profile. Use Clear and remove downloaded files when working on a machine you do not control."
+        },
+        {
+          "title": "No hidden replay",
+          "body": "The site does not keep a server-side history of your sessions or replay past matrices. Reopening a page is not a way to recover a matrix that your browser has cleared."
+        },
+        {
+          "title": "Judgment limits",
+          "body": "Arithmetic cannot tell you whether a criterion belongs in the list, whether a weight is biased, or whether two scores were judged consistently. Those choices still belong to the person making the decision."
+        },
+        {
+          "title": "Missing evidence limits",
+          "body": "A precise decimal can create false confidence when the underlying scores are guesses. Treat unsupported numbers as placeholders for research, and test them in sensitivity analysis before relying on a narrow lead."
+        },
+        {
+          "title": "Cost and scale limits",
+          "body": "This grid expects 1–10 goodness scores rather than mixing raw dollars, percentages and counts. Compare affordability through a defined scoring rubric instead of entering incompatible units into one column."
+        },
+        {
+          "title": "Risk is not probability",
+          "body": "A higher weighted total describes fit against your stated preferences, not the probability that an outcome will succeed. Contracts, technical checks and professional advice address risks this arithmetic does not model."
+        },
+        {
+          "title": "Independent and free",
+          "body": "This is an independent site run by its owner and is not affiliated with, sponsored by or endorsed by any brand named in examples or linked references. Use of the calculator carries no charge."
+        },
+        {
+          "title": "Clear policies and contact",
+          "body": "Read the [Privacy Policy](/privacy/) for data handling details and the [Terms of Use](/terms/) for acceptable use and liability boundaries. Questions, corrections or export problems can be sent through the [Contact page](/contact/)."
+        },
+        {
+          "title": "What to include in a report",
+          "body": "When reporting a calculation that looks wrong, include the weights, scores, expected total and the result you saw. Avoid sending confidential names if generic labels can demonstrate the issue just as well."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How is a decision matrix different from a pros-and-cons list?",
+      "answer": "A pros-and-cons list records advantages and disadvantages, but usually gives each point similar visual weight. A decision matrix scores every option against the same criteria and multiplies by explicit priorities. It makes trade-offs measurable and easier to revisit, though it cannot guarantee that your scoring judgments are objective."
+    },
+    {
+      "question": "When is an unweighted matrix a better starting point?",
+      "answer": "An unweighted matrix suits an early pass when all criteria genuinely deserve equal influence or when you want a quick baseline before assigning priorities. Compare its order with the weighted result: if the winner changes, the difference shows exactly how much your stated preferences are shaping the decision."
+    },
+    {
+      "question": "What should I do when two criteria measure the same thing?",
+      "answer": "Overlapping criteria can count one preference twice, giving it more influence than you intended. For example, low fees and total cost may largely reflect the same expense. Combine overlapping columns or reduce their weights deliberately, then compare the revised result and its sensitivity."
+    },
+    {
+      "question": "How do deal-breaker requirements fit into a matrix?",
+      "answer": "Apply non-negotiable pass-or-fail requirements before scoring. An option that fails a legal, safety or budget constraint should not win because other strengths compensate for it. Remove disqualified alternatives from the shortlist, then use weighted scoring to compare the remaining viable choices."
+    },
+    {
+      "question": "How can a group use one matrix without arguing over every number?",
+      "answer": "Agree on the criteria and their meaning together, then let participants suggest weights and scores with brief reasons. Discuss the widest disagreements first and check where group averages become sensitive. Recording assumptions in the shared export gives everyone the same reference for a later review."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://decisionmatrixcalculator.com/#webpage",
+        "url": "https://decisionmatrixcalculator.com/",
+        "name": "Decision Matrix Calculator – Free, Weighted & Online",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://decisionmatrixcalculator.com/#app",
+        "name": "Decision Matrix Calculator",
+        "url": "https://decisionmatrixcalculator.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Weighted scoring with normalized criteria weights",
+          "Unrounded ranking, winners and ties",
+          "Contribution breakdown and sensitivity analysis",
+          "CSV import and escaped CSV export",
+          "Printable PDF export"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://decisionmatrixcalculator.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is a decision matrix different from a pros-and-cons list?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A pros-and-cons list records advantages and disadvantages, but usually gives each point similar visual weight. A decision matrix scores every option against the same criteria and multiplies by explicit priorities. It makes trade-offs measurable and easier to revisit, though it cannot guarantee that your scoring judgments are objective."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When is an unweighted matrix a better starting point?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An unweighted matrix suits an early pass when all criteria genuinely deserve equal influence or when you want a quick baseline before assigning priorities. Compare its order with the weighted result: if the winner changes, the difference shows exactly how much your stated preferences are shaping the decision."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do when two criteria measure the same thing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Overlapping criteria can count one preference twice, giving it more influence than you intended. For example, low fees and total cost may largely reflect the same expense. Combine overlapping columns or reduce their weights deliberately, then compare the revised result and its sensitivity."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do deal-breaker requirements fit into a matrix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Apply non-negotiable pass-or-fail requirements before scoring. An option that fails a legal, safety or budget constraint should not win because other strengths compensate for it. Remove disqualified alternatives from the shortlist, then use weighted scoring to compare the remaining viable choices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can a group use one matrix without arguing over every number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Agree on the criteria and their meaning together, then let participants suggest weights and scores with brief reasons. Discuss the widest disagreements first and check where group averages become sensitive. Recording assumptions in the shared export gives everyone the same reference for a later review."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

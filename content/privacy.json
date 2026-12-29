@@ -1,0 +1,92 @@
+{
+  "title": "Privacy Policy – Decision Matrix Calculator",
+  "description": "What Decision Matrix Calculator stores: your matrix stays in your browser, nothing you type is uploaded, and the site keeps no log of your inputs.",
+  "h1": "Privacy Policy",
+  "heroText": "Decision Matrix Calculator runs the whole matrix in your browser, so the alternatives, the criteria weights and the scores you type stay on your own device.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-stays-in-your-browser",
+      "title": "What stays in your browser",
+      "body": "Everything the calculator works on is held in the open page and is gone once you close the tab.",
+      "items": [
+        {
+          "title": "Your matrix",
+          "body": "Decision alternatives, criterion names, criteria weights and the entries on the 1 to 10 scoring scale exist only in that page."
+        },
+        {
+          "title": "Files you import",
+          "body": "A CSV you import is read on your device. The file itself is never sent to this site."
+        },
+        {
+          "title": "Files you export",
+          "body": "A csv export and a printable PDF are produced in your browser and saved straight to your device."
+        },
+        {
+          "title": "No input log",
+          "body": "The site keeps no record of what you type, and it never replays your inputs to anyone."
+        }
+      ]
+    },
+    {
+      "id": "what-the-site-receives",
+      "title": "What the site does receive",
+      "body": "Two things reach this site's own server, and nothing else does.",
+      "items": [
+        {
+          "title": "Page requests",
+          "body": "Your browser asks the host for the page, the script and the styles, and the host processes that request in order to deliver them."
+        },
+        {
+          "title": "Messages you send",
+          "body": "If you write through the [contact form](/contact/), the message and the details you type into it are stored by this site."
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "Messages sent through the form",
+      "body": "A message is kept so that it can be read and answered, and for no other purpose.",
+      "items": [
+        {
+          "title": "Who reads it",
+          "body": "The one person who runs Decision Matrix Calculator."
+        },
+        {
+          "title": "Not shared",
+          "body": "A message is not sold, and it is not passed to advertisers or to analytics services."
+        },
+        {
+          "title": "Removing a message",
+          "body": "Write through the form again, name the message and ask for it to be deleted; it is then removed from this site's storage."
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "The calculator sets no cookies of its own.",
+      "items": [
+        {
+          "title": "Host cookies",
+          "body": "The service that delivers the page may set a cookie it needs to serve the site; the [cookies page](/cookies/) says what it is for."
+        }
+      ]
+    },
+    {
+      "id": "changes-to-this-policy",
+      "title": "Changes to this policy",
+      "body": "If what the site stores changes, this page changes with it, and the version published here is the one that applies.",
+      "items": [
+        {
+          "title": "Related pages",
+          "body": "The [terms of use](/terms/) cover what the tool promises and what it does not."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

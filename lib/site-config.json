@@ -1,0 +1,973 @@
+{
+  "title": "Decision Matrix Calculator",
+  "description": "Free weighted decision matrix calculator in your browser: rank options by weights, with formula, contributions and sensitivity. No sign-up, nothing uploaded.",
+  "brandName": "Decision Matrix Calculator",
+  "domain": "decisionmatrixcalculator.com",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Decision Matrix Calculator – Free, Weighted & Online",
+    "description": "Use Decision Matrix Calculator free with no sign-up. Weight criteria, score options, see the formula, ranked totals and sensitivity, then export CSV or PDF.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Calculator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "2685078a074da8343c45cf1df649984ca892d33e7142c392c442d1f61aad408b",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:294b39733782213bf5b95acb387acd14d0f7033c13060d6dfbe976c30204c3f4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Decision Matrix Calculator",
+    "description": "Write to the person who runs Decision Matrix Calculator about a result that looks wrong, a missing feature, a file that will not open, or a privacy question.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1e7344f50c4fd06944922d5cf0168dae4d012af53e91a2848262fecbf70bd188",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:037bad709f2c9b12b11ce351f45f7226bc5d453533c9c7b9538fa17bb56ce0f0",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Decision Matrix Calculator",
+    "description": "What Decision Matrix Calculator stores: your matrix stays in your browser, nothing you type is uploaded, and the site keeps no log of your inputs.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "073d5ea0056da242a089c1563f20088fdda0808d8b69d4e2dae3e76aa7a0cf00",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:9e9e2ee5f1588acf712a545ae633b514412e52253070754f280e93b70c55d9fd",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use – Decision Matrix Calculator",
+    "description": "The terms for using Decision Matrix Calculator: a free tool with no account, no warranty, and a ranking that is arithmetic rather than advice.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "bed7ab18fefd02d3a1b31a437aeddcc0b560a5a7ae77cbf159ca70b8b2cda140",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a4b74d0c4062224e00e7696e74696234f1b06fb277dd364a986ac9f5abfa487a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies – Decision Matrix Calculator",
+    "description": "Decision Matrix Calculator sets no cookies of its own: your matrix lives in the open page and disappears when you close the tab.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies – Decision Matrix Calculator",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "24e8ffaf8c1eff50295913b87ca20f7b52d5f8ef7e34935cabcedf88f100f6cf",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:338c2ae80a72ef6677585d38549858ebf9b8e8d8b68e2204a657ff74f77fe5db",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Calculator",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#154463",
+  "surface": "#1d557a",
+  "text": "#f2f7fa",
+  "accent": "#2fbf8f",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "one-line-tool-title",
+    "matrix-result-workbench-with-status-line",
+    "short-answer-and-brand-line",
+    "how-to-use-checklists",
+    "formula-and-contributions",
+    "worked-vendor-example-table",
+    "privacy-and-honest-limits",
+    "remaining-questions-faq",
+    "closing-tool-verb-link"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.28,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1240,
+  "colors": {
+    "background": "#154463",
+    "surface": "#1d557a",
+    "text": "#f2f7fa",
+    "accent": "#2fbf8f",
+    "secondary": "#0f3350",
+    "gradient": {
+      "angle": 165,
+      "from": "#185368",
+      "to": "#1d6970"
+    },
+    "font": "'Fira Sans', system-ui, sans-serif",
+    "headingFont": "'Chivo', system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "cards": "",
+    "steps": "",
+    "table": "",
+    "faq": "",
+    "actions": "",
+    "form": "",
+    "statusStrip": ""
+  },
+  "aestheticDirection": "weighted ink",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.05,
+      "section": 1
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.4,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0,0,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "A winner you can defend.",
+    "lede": "Weight what matters, score each option from 1 to 10, and see the winner, its formula and its flip point in your browser."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "variant": "连续墨蓝首屏场：从页眉下铺到计算台与短答，内部只有一个整宽组，不把工具挤进窄栏",
+        "children": [
+          {
+            "type": "group",
+            "variant": "首屏舞台自上而下：一行紧凑题名 → 横贯内容宽的计算台（内部左右分轨）→ 贴台底活状态行 → 工具正下方短答与品牌句",
+            "span": 12,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只有一行紧凑左对齐 H1（冻结标题 Decision Matrix Calculator）贴内容左缘；H1 上方和 H1",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "一整块有边界的计算台（#1D557A 平涂面、2px #0F3350 外缘、16px 圆角），内部 data-split",
+                "emphasis": "lead",
+                "collapse": "stack",
+                "capability": "weighted-matrix-editor"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "紧贴计算台底边的一行 role=status 活文本，无胶囊框：idle 说明要填权重与分数，success 报赢家与按"
+              },
+              {
+                "type": "prose",
+                "variant": "工具正下方的短答区：完整渲染 opening 短答段落（免费、无账户、空白或样例起步、可解释赢家），并以品牌句 A wi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "variant": "How to use a decision matrix 完整三组清单按冻结顺序排布：首个有序列表用与正文同字号的薄荷普",
+        "source": "how-to-use",
+        "collapse": "stack"
+      },
+      {
+        "type": "cards",
+        "variant": "Formula and contributions：深一档墨蓝平涂色带（#123A57）承载节标题、导语与十条题文行，两",
+        "source": "answer-and-formula",
+        "collapse": "stack"
+      },
+      {
+        "type": "table",
+        "variant": "Vendor example worked：节标题、导语与冻结七列 caption 表格（表头下 2px 薄荷线、偶行",
+        "source": "worked-example",
+        "collapse": "scroll",
+        "mobilePresentation": "cards"
+      },
+      {
+        "type": "cards",
+        "variant": "Privacy and honest limits：平涂色阶面上的无框题文行两列排布；浏览器本地处理、无账户独立运营、非",
+        "source": "privacy-and-limits",
+        "collapse": "stack"
+      },
+      {
+        "type": "faq",
+        "variant": "首页 data-copy=faq 的五条问答渲染为单列原生 details/summary 折叠披露，无卡片框无分割线，",
+        "collapse": "stack"
+      },
+      {
+        "type": "actions",
+        "variant": "墨蓝收尾带：只放冻结 CTA 文案 Build my matrix 作为带下划线的薄荷色链接（href=#tool），每",
+        "label": "Build my matrix"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "联系页短题区：H1 Contact 与冻结 opening 导语各一句，沿用墨蓝场与 Chivo 题名，无图片、无眉标；",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "variant": "联系表单置于页首主位置",
+              "span": 7,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "完整渲染平台工作联系表单卡片 form data-shipsite-contact（台面色 #1D557A、16px 圆",
+                  "label": "Send message",
+                  "emphasis": "lead"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "what-to-include 的标题、导语与全部条目渲染成题文行清单，放在表单旁的阅读栏，每条说明附一句为什么有帮助；",
+                  "source": "what-to-include"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "what-to-write-about：节标题与导语在上，全部主题条目做成无框题文行两列排布（窄屏单列），标题点明可写的",
+          "source": "what-to-write-about",
+          "collapse": "stack"
+        },
+        {
+          "type": "cards",
+          "variant": "what-this-site-cannot-help-with：整组放在深一档平涂色阶 #123A57 上，无框题文行，",
+          "source": "what-this-site-cannot-help-with",
+          "collapse": "stack"
+        },
+        {
+          "type": "prose",
+          "variant": "how-messages-are-handled：标题、段落与条目按阅读列排布，说清谁读消息、如何处理与删除请求，链接指",
+          "source": "how-messages-are-handled"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "法律文档题头：冻结 opening 的 H1 Privacy Policy 与一段导语，墨蓝场浅色字，行宽受控，无图片",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "what-stays-in-your-browser：节标题与导语在上，四个条目用无框题文行两列排布，标题 20px 在",
+          "source": "what-stays-in-your-browser",
+          "collapse": "stack"
+        },
+        {
+          "type": "cards",
+          "variant": "what-the-site-receives：整组落在平涂色阶 #123A57 上，条目无框题文行，保留指向 /cont",
+          "source": "what-the-site-receives",
+          "collapse": "stack"
+        },
+        {
+          "type": "prose",
+          "variant": "messages：标题、段落与列表条目按阅读列完整排版，段距宽松、不用连续细线分隔",
+          "source": "messages"
+        },
+        {
+          "type": "cards",
+          "variant": "cookies：无框题文行，保留指向 /cookies/ 的链接",
+          "source": "cookies",
+          "collapse": "stack"
+        },
+        {
+          "type": "prose",
+          "variant": "changes-to-this-policy：标题与说明段，保留 /terms/ 链接；文末不另加卡片导航",
+          "source": "changes-to-this-policy"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "法律文档题头：冻结 opening 的 H1 Terms of Use 与一段导语，墨蓝场浅色字，无图片",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "using-the-tool：标题导语在上，三条题文行横排或两列对齐，保留 /privacy/ 链接",
+          "source": "using-the-tool",
+          "collapse": "stack"
+        },
+        {
+          "type": "cards",
+          "variant": "what-the-results-mean：四条题文行两列排布，突出‘算术而非建议’与‘微小领先未必稳’的标题",
+          "source": "what-the-results-mean",
+          "collapse": "stack"
+        },
+        {
+          "type": "cards",
+          "variant": "no-warranty-and-limits：整组落在平涂色阶 #123A57 上，无框题文行，不加红框警告装饰",
+          "source": "no-warranty-and-limits",
+          "collapse": "stack"
+        },
+        {
+          "type": "prose",
+          "variant": "changes-to-these-terms：标题、段落与条目阅读列排版，保留指向 /contact/ 的链接",
+          "source": "changes-to-these-terms"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "法律文档题头：冻结 opening 的 H1 Cookies 与一段导语（Cookie 页正文承诺本站不设自己的 Coo",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "cookies-this-site-sets：三条题文行整齐排列，保留指向首页计算器的链接",
+          "source": "cookies-this-site-sets",
+          "collapse": "stack"
+        },
+        {
+          "type": "cards",
+          "variant": "cookies-the-host-may-set：整组放在平涂色阶 #123A57 上，无框题文行两条，区分本站与托管方",
+          "source": "cookies-the-host-may-set",
+          "collapse": "stack"
+        },
+        {
+          "type": "prose",
+          "variant": "what-is-stored-instead：标题导语与条目按阅读列排版，说明矩阵只活在打开页面与下载文件里",
+          "source": "what-is-stored-instead"
+        },
+        {
+          "type": "prose",
+          "variant": "questions-about-cookies：标题与段落，保留 /contact/ 与 /terms/ 链接",
+          "source": "questions-about-cookies"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "variant": "连续墨蓝首屏场：从页眉下铺到计算台与短答，内部只有一个整宽组，不把工具挤进窄栏",
+          "children": [
+            {
+              "type": "group",
+              "variant": "首屏舞台自上而下：一行紧凑题名 → 横贯内容宽的计算台（内部左右分轨）→ 贴台底活状态行 → 工具正下方短答与品牌句",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "只有一行紧凑左对齐 H1（冻结标题 Decision Matrix Calculator）贴内容左缘；H1 上方和 H1",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "一整块有边界的计算台（#1D557A 平涂面、2px #0F3350 外缘、16px 圆角），内部 data-split",
+                  "emphasis": "lead",
+                  "collapse": "stack",
+                  "capability": "weighted-matrix-editor"
+                },
+                {
+                  "type": "statusStrip",
+                  "variant": "紧贴计算台底边的一行 role=status 活文本，无胶囊框：idle 说明要填权重与分数，success 报赢家与按"
+                },
+                {
+                  "type": "prose",
+                  "variant": "工具正下方的短答区：完整渲染 opening 短答段落（免费、无账户、空白或样例起步、可解释赢家），并以品牌句 A wi"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "variant": "How to use a decision matrix 完整三组清单按冻结顺序排布：首个有序列表用与正文同字号的薄荷普",
+          "source": "how-to-use",
+          "collapse": "stack"
+        },
+        {
+          "type": "cards",
+          "variant": "Formula and contributions：深一档墨蓝平涂色带（#123A57）承载节标题、导语与十条题文行，两",
+          "source": "answer-and-formula",
+          "collapse": "stack"
+        },
+        {
+          "type": "table",
+          "variant": "Vendor example worked：节标题、导语与冻结七列 caption 表格（表头下 2px 薄荷线、偶行",
+          "source": "worked-example",
+          "collapse": "scroll",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "cards",
+          "variant": "Privacy and honest limits：平涂色阶面上的无框题文行两列排布；浏览器本地处理、无账户独立运营、非",
+          "source": "privacy-and-limits",
+          "collapse": "stack"
+        },
+        {
+          "type": "faq",
+          "variant": "首页 data-copy=faq 的五条问答渲染为单列原生 details/summary 折叠披露，无卡片框无分割线，",
+          "collapse": "stack"
+        },
+        {
+          "type": "actions",
+          "variant": "墨蓝收尾带：只放冻结 CTA 文案 Build my matrix 作为带下划线的薄荷色链接（href=#tool），每",
+          "label": "Build my matrix"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "weighted-matrix-editor",
+    "title": "Weighted decision matrix editor",
+    "jtbd": "In-browser weighted decision matrix editor: an editable spreadsheet grid where options are rows (editable option-name input carrying data-option-index=0-based row index, plus a remove button) and criteria are columns (each sticky column hea",
+    "inputs": [
+      {
+        "id": "csv-file",
+        "kind": "file",
+        "label": "Import CSV",
+        "required": true,
+        "typical": {
+          "kind": "document",
+          "profile": "a small UTF-8 CSV exported from a spreadsheet: header row criterion,weight,<Option 1>,<Option 2>… and 2–12 criterion rows with numeric weights and 1–10 scores, under 30 KB"
+        }
+      }
+    ],
+    "output": {
+      "label": "Ranked options with winner or tie, formula and sensitivity",
+      "description": "Inside [data-tool-output]: 'Winner: name — total2dp' or 'Tie: names — total2dp', every option's rank, name and two-decimal total beside a stacked contribution bar, a leader formula strip, a 'Show the"
+    },
+    "acceptance": [
+      {
+        "id": "vendor-sample-ranking",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Winner: Vendor C"
+          },
+          {
+            "kind": "contains",
+            "value": "8.10"
+          },
+          {
+            "kind": "contains",
+            "value": "8.00"
+          },
+          {
+            "kind": "contains",
+            "value": "7.90"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Try vendor example"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Winner: Vendor C"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "0.40×8 + 0.30×8"
+          }
+        ],
+        "expectedState": "success",
+        "steps": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "csv-import-zero-weight-and-live",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Tie"
+          },
+          {
+            "kind": "contains",
+            "value": "7.50"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "7.67"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "7.00"
+          },
+          {
+            "do": "type",
+            "target": "[data-weight-for=C2]",
+            "text": "2"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Tie"
+          }
+        ],
+        "files": {
+          "csv-file": {
+            "name": "shortlist.csv",
+            "mimeType": "text/csv",
+            "base64": "Y3JpdGVyaW9uLHdlaWdvdCxBLEIKQzEsMiw4LDYKQzIsMSw3LDkKQzMsMCwxLDEwCg=="
+          }
+        },
+        "expectedState": "success",
+        "steps": [
+          "s2",
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "csv-import-unrounded-precision-o",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Winner: A"
+          },
+          {
+            "kind": "contains",
+            "value": "8.99"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Tie"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Winner: A"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "8.99"
+          }
+        ],
+        "files": {
+          "csv-file": {
+            "name": "close-race.csv",
+            "mimeType": "text/csv",
+            "base64": "Y3JpdGVyaW9uLHdlaWdvdCxBLEIKVzEsLDEwMCw5LDkKVzIsMSwyLDEK"
+          }
+        },
+        "expectedState": "success",
+        "steps": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "id": "all-zero-weights-blocked",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "All weights are zero. Set at least one weight above 0 to rank."
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Try vendor example"
+          },
+          {
+            "do": "type",
+            "target": "[data-weight-for=Price]",
+            "text": "0"
+          },
+          {
+            "do": "type",
+            "target": "[data-weight-for=Quality]",
+            "text": "0"
+          },
+          {
+            "do": "type",
+            "target": "[data-weight-for=Support]",
+            "text": "0"
+          },
+          {
+            "do": "type",
+            "target": "[data-weight-for=Delivery]",
+            "text": "0"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "All weights are zero"
+          }
+        ],
+        "expectedState": "error",
+        "steps": [
+          "s2"
+        ]
+      },
+      {
+        "id": "formula-like-label-safe-export",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "=SUM(A1:A9)"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Try vendor example"
+          },
+          {
+            "do": "type",
+            "target": "[data-option-index=0]",
+            "text": "=SUM(A1:A9)"
+          },
+          {
+            "do": "download",
+            "target": "Download CSV",
+            "type": "csv"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "=SUM(A1:A9)"
+          }
+        ],
+        "expectedState": "success",
+        "steps": [
+          "s5"
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Everything you type or import is calculated in this tab's memory and disappears when you close or clear the page."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "7320d0226f8a67897a24ac4b60359ea3cf5c9e7e3baf2c35c2d6026750e83e73",
+  "assetPlan": [
+  {
+    "path": "/images/entities/vendor-a-base.svg",
+    "subject": "Vendor A",
+    "purpose": "",
+    "alt": "Vendor A",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "vendor-a-base",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/vendor-b-base.svg",
+    "subject": "Vendor B",
+    "purpose": "",
+    "alt": "Vendor B",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "vendor-b-base",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/vendor-c-base.svg",
+    "subject": "Vendor C",
+    "purpose": "",
+    "alt": "Vendor C",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "vendor-c-base",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#154463;--surface:#1D557A;--surface-alt:#0F3350;--text:#F2F7FA;--accent:#2FBF8F;--on-accent:#0B2233;--line:#7FB3CC;--radius:14px;--well:#0F3350;--band:#123A57;--muted:#C7DCE8;--coral:#FF9E94;--font-display:'Chivo',system-ui,sans-serif;--font-body:'Fira Sans',system-ui,sans-serif}html{background:var(--background);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.6}body{background:var(--background);color:var(--text);font-family:var(--font-body);-webkit-font-smoothing:antialiased}h1,h2,h3,h4,.ss-hero-head h1{font-family:var(--font-display);font-weight:700;letter-spacing:-0.015em;color:var(--text);text-wrap:balance}p,li{line-height:1.62;text-wrap:pretty}a{color:#8FE3C4;text-decoration:underline;text-underline-offset:3px}a:hover{color:#B9F5DE}a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.ss-header{background:#154463;color:var(--text);border-bottom:2px solid #0F3350}.ss-header-row{align-items:center}.site-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#F2F7FA;font-family:var(--font-display);font-weight:700}.site-brand:hover{color:#8FE3C4}.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:28px}.site-nav a{color:#F2F7FA;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}.site-nav a:hover{color:#8FE3C4;text-decoration:underline}.ss-hero{background:#154463;color:#F2F7FA}.ss-hero-head h1{color:#F2F7FA;font-weight:700}.ss-hero-intro p{color:#E6F2F8;font-size:17px;line-height:1.65}.ss-tool{background:#1D557A;border:2px solid #0F3350;border-radius:16px;color:#F2F7FA;box-shadow:none}.ss-tool h2,.ss-tool h3{color:#F2F7FA;font-family:var(--font-display)}.ss-tool-more{border-top:2px solid #123A57}.ss-tool-more summary{color:#8FE3C4;min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}.button,button,.ss-primary,.ss-secondary{font-family:var(--font-body);font-weight:600;letter-spacing:0;cursor:pointer;transition:background-color 180ms ease-out,border-color 180ms ease-out,color 180ms ease-out;border-radius:10px}button.ss-primary,.ss-primary{min-height:52px;background:#2FBF8F;color:#0B2233;border:2px solid #2FBF8F;padding:12px 22px;font-size:16px;box-shadow:none}.ss-primary:hover{background:#26A87C;border-color:#26A87C;color:#0B2233}.ss-primary:active{background:#1E8C67;border-color:#1E8C67}.ss-primary:focus-visible{outline:3px solid #B9F5DE;outline-offset:3px}.ss-primary[aria-disabled=true],.ss-primary:disabled{background:#86BFA9;border-color:#86BFA9;color:#0B2233;cursor:not-allowed}.ss-secondary{min-height:44px;background:#1D557A;color:#F2F7FA;border:2px solid #7FB3CC;padding:10px 16px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}.ss-secondary:hover{background:#24638C;border-color:#F2F7FA;color:#F2F7FA}.ss-secondary:active{background:#0F3350;border-color:#F2F7FA}.ss-secondary:focus-visible{outline:3px solid #2FBF8F;outline-offset:3px}.ss-secondary:disabled{background:#154463;border-color:#4E7E9B;color:#B8D2E2;cursor:not-allowed}.mx-quiet{background:none;border:0;padding:0;color:#8FE3C4;text-decoration:underline;text-underline-offset:3px;font:inherit;font-size:15px;min-height:44px;display:inline-flex;align-items:center;cursor:pointer}.mx-quiet:hover{color:#B9F5DE;background:#16486D;border-radius:6px}.mx-quiet:focus-visible{outline:3px solid #2FBF8F;outline-offset:3px}.mx-quiet:disabled{color:#7FA3B8;cursor:not-allowed;text-decoration:none}.mx-well{background:#0F3350;border:2px dashed #7FB3CC;border-radius:12px;padding:12px;color:#E6F2F8}.mx-well.is-dragover{border-color:#2FBF8F;background:#16486D;border-style:solid}.mx-field-label{display:block;color:#E6F2F8;font-weight:500;font-size:15px;margin-bottom:6px}input[type=text],input[type=email],input[type=number],textarea,select{font-family:var(--font-body);font-size:16px;color:#F2F7FA;background:#0F3350;border:2px solid #7FB3CC;border-radius:8px;min-height:44px;padding:9px 12px;box-shadow:none;appearance:none;-webkit-appearance:none}input[type=number]{font-variant-numeric:tabular-nums;text-align:right;appearance:textfield;-moz-appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}input::placeholder,textarea::placeholder{color:#B8D2E2;opacity:1}textarea{min-height:120px;line-height:1.5}input:hover,textarea:hover,select:hover{border-color:#B7D8EA}input:focus,textarea:focus,select:focus{border-color:#2FBF8F;outline:3px solid rgba(47,191,143,.32);outline-offset:1px}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #2FBF8F;outline-offset:2px}input[aria-invalid=true],textarea[aria-invalid=true],input.is-invalid{border-color:#FF9E94;background:#2A2434}input:disabled,textarea:disabled,select:disabled{background:#154463;border-color:#4E7E9B;color:#A9C4D6;cursor:not-allowed}select{padding-right:38px}.mx-select{position:relative;display:inline-block}.mx-select::after{content:\"\";position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid #F2F7FA;border-bottom:2px solid #F2F7FA;transform:translateY(-70%) rotate(45deg);pointer-events:none}select option{background:#0F3350;color:#F2F7FA}input[type=range]{appearance:none;-webkit-appearance:none;height:6px;min-height:6px;padding:0;background:#154463;border:1px solid #7FB3CC;border-radius:6px;accent-color:#2FBF8F}input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:#F2F7FA;border:2px solid #0F3350}.field-error{color:#FF9E94;font-size:14px;line-height:1.45;margin-top:6px}.mx-scroll{overflow-x:auto;max-width:100%;border-radius:10px}.mx-table{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}.mx-table th,.mx-table td{padding:8px;vertical-align:top;background:#1D557A}.mx-table thead th{background:#0F3350;color:#F2F7FA;border-bottom:2px solid #2FBF8F;position:sticky;top:0;text-align:left;font-weight:600}.mx-table tbody tr:nth-child(even) td,.mx-table tbody tr:nth-child(even) th{background:#184B70}.mx-table tbody th{position:sticky;left:0;background:#123F5E}.mx-table th input,.mx-table td input{min-height:40px;padding:6px 8px;width:100%}.mx-table .opt-name{min-width:132px}.mx-table .crit-head{min-width:112px}.mx-norm{display:block;color:#8FE3C4;font-size:13px;margin-top:4px;font-variant-numeric:tabular-nums}.mx-result-well{background:#0F3350;border-radius:12px;padding:18px;color:#F2F7FA;min-height:100%}.winner-banner{background:#2FBF8F;color:#0B2233;border-radius:10px;padding:14px 16px;margin-bottom:14px}.winner-banner .win-label{display:block;font-weight:600;font-size:15px;color:#0B2233}.winner-banner .win-num{display:block;font-family:var(--font-display);font-weight:700;font-size:40px;line-height:1.15;color:#0B2233;letter-spacing:-0.02em}.rank-row{margin:12px 0;padding:10px 0}.rank-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;color:#F2F7FA;font-weight:600}.rank-top output{font-variant-numeric:tabular-nums;font-size:18px;color:#F2F7FA}.bar-track{margin-top:6px;height:16px;background:#154463;border-radius:4px;overflow:hidden;display:flex}.bar-fill{height:100%;display:flex;gap:2px}.bar-fill .seg{height:100%}.seg-c1{background:#2FBF8F}.seg-c2{background:#7FB3CC}.seg-c3{background:#B7D8EA}.seg-c4{background:#4C8DB5}.bar-leader .seg-c1{background:#2FBF8F}.bar-leader .seg-c2{background:#5CD5AA}.bar-leader .seg-c3{background:#8FE3C4}.bar-leader .seg-c4{background:#B9F5DE}.formula-strip{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;line-height:1.5;color:#E6F2F8;background:#154463;border-radius:8px;padding:10px 12px;margin-top:12px;overflow-wrap:anywhere}.export-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:center}.export-status{font-size:14px;color:#C7DCE8;margin-top:8px}.alert-error{background:#3A2530;color:#FFD7D2;border:2px solid #FF9E94;border-radius:10px;padding:12px 14px;font-weight:500;line-height:1.5}.status-line{color:#C7DCE8;font-size:14px;line-height:1.5;padding:10px 0;margin:0}.status-line[data-tone=ok]{color:#8FE3C4;font-weight:600}.status-line[data-tone=err]{color:#FFB4AB;font-weight:600}.error-scene .mx-table input.is-invalid{border-color:#FF9E94}.error-scene .score-bad{background:#2A2434;border-color:#FF9E94}.table-prose table,.ss-section table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.table-prose th,.ss-section th{text-align:left;border-bottom:2px solid #2FBF8F;padding:12px 10px;color:#F2F7FA}.table-prose td,.ss-section td{padding:12px 10px;border-bottom:0;color:#F2F7FA}.table-prose tbody tr:nth-child(even),.ss-section tbody tr:nth-child(even){background:#1D557A}.tone-band{background:#123A57;border-radius:16px;padding:28px}.closing-band{background:#0F3350;border-radius:16px;padding:32px;color:#F2F7FA}.closing-band a{color:#8FE3C4;font-weight:600;font-size:18px}.ss-section details{border:0;background:#1D557A;border-radius:10px;padding:4px 16px;margin-bottom:10px}.ss-section details summary{min-height:52px;font-family:var(--font-display);font-weight:600;font-size:19px;color:#F2F7FA;cursor:pointer}@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}@media print{body,html,.ss-header{background:#fff!important;color:#000!important}.ss-header,.no-print,button,summary{display:none!important}.ss-tool,.mx-result-well,.winner-banner{background:#fff!important;color:#000!important;border:1px solid #000}.winner-banner *,.ss-tool *,.mx-table th,.mx-table td{color:#000!important}}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "weighted-matrix-editor"
+  ],
+  "authE2E": true,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Calculator",
+    "links": [
+      {
+        "label": "Decision Matrix Calculator",
+        "href": "/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent site run by its owner and not affiliated with any example brand; free to use with no account. Rankings are arithmetic from your weights and scores, not legal, financial or hiring advice."
+}

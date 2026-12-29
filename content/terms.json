@@ -1,0 +1,85 @@
+{
+  "title": "Terms of Use – Decision Matrix Calculator",
+  "description": "The terms for using Decision Matrix Calculator: a free tool with no account, no warranty, and a ranking that is arithmetic rather than advice.",
+  "h1": "Terms of Use",
+  "heroText": "Decision Matrix Calculator is a free tool, and these terms say what it gives you and what it does not.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "using-the-tool",
+      "title": "Using the tool",
+      "body": "You may use the calculator for personal and for commercial decisions alike.",
+      "items": [
+        {
+          "title": "No account",
+          "body": "There is nothing to register for and no paid plan to buy."
+        },
+        {
+          "title": "Your inputs are yours",
+          "body": "What you type stays on your device, as the [privacy policy](/privacy/) sets out."
+        },
+        {
+          "title": "Keeping your result",
+          "body": "You may keep a csv export or a printable PDF of your matrix and share it as you like."
+        }
+      ]
+    },
+    {
+      "id": "what-the-results-mean",
+      "title": "What the results mean",
+      "body": "The tool multiplies each score by its weight and adds the results. The ranking is arithmetic, not a judgement about your options.",
+      "items": [
+        {
+          "title": "Scores are opinions",
+          "body": "The 1 to 10 scoring scale records what you think of each option, and two people scoring the same option rarely agree."
+        },
+        {
+          "title": "A small lead is not a winner",
+          "body": "Ranking uses unrounded values, so a lead of a few hundredths can rest on one score and can disappear when you edit it."
+        },
+        {
+          "title": "Rank reversal",
+          "body": "Change the criteria weights and the order can flip: an option that leads on price can fall behind once speed is weighted higher."
+        },
+        {
+          "title": "Not advice",
+          "body": "No result on this site is legal, financial, medical or hiring advice."
+        }
+      ]
+    },
+    {
+      "id": "no-warranty-and-limits",
+      "title": "No warranty and limits",
+      "body": "The tool is provided as it is, and this site does not promise that it is error-free or always available.",
+      "items": [
+        {
+          "title": "No warranty",
+          "body": "No guarantee is given that the calculator is accurate, complete or uninterrupted."
+        },
+        {
+          "title": "The decision is yours",
+          "body": "The site is not responsible for the choice you make with a result, or for any loss that follows from it."
+        },
+        {
+          "title": "Check the numbers",
+          "body": "For a decision that costs money or a job, confirm the totals against your own spreadsheet before you commit."
+        }
+      ]
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes to these terms",
+      "body": "These terms may change as the tool changes, and the version published on this page is the one that applies.",
+      "items": [
+        {
+          "title": "Questions",
+          "body": "If something here is unclear, write through the [contact form](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

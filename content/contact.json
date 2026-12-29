@@ -1,0 +1,107 @@
+{
+  "title": "Contact Decision Matrix Calculator",
+  "description": "Write to the person who runs Decision Matrix Calculator about a result that looks wrong, a missing feature, a file that will not open, or a privacy question.",
+  "h1": "Contact Decision Matrix Calculator",
+  "heroText": "Use the form on this page to reach Decision Matrix Calculator. Say what you were doing and what you expected, and the message goes to the person who can look at it.",
+  "ctas": [
+    {
+      "label": "Open the calculator",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What you can write about",
+      "body": "Four kinds of message reach this site, and each one needs different details.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "The ranking, the weighted total or the contribution breakdown came out different from the total you worked out by hand."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Something the matrix needs and does not have, for example a scoring scale other than 1 to 10, or a second way to see the same numbers."
+        },
+        {
+          "title": "A file that will not open",
+          "body": "A csv export or a printable PDF that does not open, or a CSV the tool refuses to import."
+        },
+        {
+          "title": "A privacy question",
+          "body": "Anything about what the site keeps, or a request to remove a message you already sent."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "The details below let the problem be reproduced instead of guessed at.",
+      "items": [
+        {
+          "title": "For a wrong result",
+          "body": "The decision alternatives, the criteria weights and the 1 to 10 scores you entered, plus the total you expected and the total the tool showed."
+        },
+        {
+          "title": "For a file problem",
+          "body": "Which browser you used, what you downloaded, and what happened when you opened the file."
+        },
+        {
+          "title": "For a missing feature",
+          "body": "The decision you are trying to make and the step where you stopped."
+        },
+        {
+          "title": "For a privacy request",
+          "body": "Which message you mean and roughly when you sent it."
+        }
+      ]
+    },
+    {
+      "id": "what-this-site-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "The site answers questions about the tool, not about your decision.",
+      "items": [
+        {
+          "title": "Choosing between your options",
+          "body": "The calculator ranks what you score. It does not say which option is right for you."
+        },
+        {
+          "title": "Professional advice",
+          "body": "No legal, financial, medical or hiring advice comes from this site."
+        },
+        {
+          "title": "Accounts and billing",
+          "body": "There is no sign-up and no paid plan here, so there is no account to recover and no payment to dispute."
+        },
+        {
+          "title": "Other products",
+          "body": "Questions about other tools and spreadsheets are outside what this site can answer."
+        }
+      ]
+    },
+    {
+      "id": "how-messages-are-handled",
+      "title": "How your message is handled",
+      "body": "A message sent through the form is kept by this site's own server so that it can be read and answered.",
+      "items": [
+        {
+          "title": "Read by one person",
+          "body": "Every message goes to the one person who runs Decision Matrix Calculator. No team and no support desk sit behind the form."
+        },
+        {
+          "title": "No promised reply time",
+          "body": "Messages are read as they arrive, but this site does not promise an answer within a set number of days."
+        },
+        {
+          "title": "Where the details live",
+          "body": "What is kept and how to have a message removed are set out in the [privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
