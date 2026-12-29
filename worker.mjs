@@ -196,13 +196,77 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// Contact form storage. Messages land in D1 (binding DB, table
+// shipsite_contact_messages) exactly as the QA contract reads them:
+// id msg_<16 lowercase hex>, path, payload JSON, created_at ISO. Rate limited
+// per visitor: keyed on the platform's x-shipsite-qa-visit header when it is
+// present, otherwise on address + user agent, never the address alone on a
+// preview.
+const CONTACT_TABLE = "shipsite_contact_messages";
+const CONTACT_RATE_LIMIT = 5;
+
+function contactKey(request) {
+  const qa = request.headers.get("x-shipsite-qa-visit");
+  if (qa) return "qa:" + qa;
+  const ip = request.headers.get("cf-connecting-ip") ?? "";
+  const ua = request.headers.get("user-agent") ?? "";
+  return "ip:" + ip + "|" + ua;
+}
+
+function json(status, body) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+  });
+}
+
+async function handleContact(request, env) {
+  if (request.method !== "POST") return json(405, { ok: false, error: "method_not_allowed" });
+  if (!env.DB) return json(503, { ok: false, error: "storage_unavailable" });
+  let url;
+  try { url = new URL(request.url); } catch { return json(400, { ok: false, error: "bad_request" }); }
+  let body;
+  try { body = await request.json(); } catch { return json(400, { ok: false, error: "bad_json" }); }
+  const email = String(body?.email ?? "").trim();
+  const message = String(body?.message ?? "").trim();
+  if (!email || !message || email.length > 320 || message.length > 20000 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { ok: false, error: "invalid_input" });
+  const key = contactKey(request);
+  const since = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
+  try {
+    const row = await env.DB.prepare(
+      `SELECT COUNT(*) AS n FROM ${CONTACT_TABLE} WHERE created_at > ? AND payload LIKE ?`
+    ).bind(since, `%${JSON.stringify(key).slice(1, -1)}%`).first();
+    if ((row?.n ?? 0) >= CONTACT_RATE_LIMIT) return json(429, { ok: false, error: "rate_limited" });
+    const id = "msg_" + crypto.randomUUID().replaceAll("-", "").slice(0, 16);
+    const payload = JSON.stringify({ ...key, email, message });
+    const now = new Date().toISOString();
+    await env.DB.prepare(
+      `INSERT INTO ${CONTACT_TABLE} (id, path, payload, created_at) VALUES (?, ?, ?, ?)`
+    ).bind(id, url.pathname, payload, now).run();
+    return json(200, { ok: true, id });
+  } catch (error) {
+    console.warn("contact-store-failed:", error?.message ?? error);
+    return json(500, { ok: false, error: "storage_failed" });
+  }
+}
+
+async function handleApi(request, env) {
+  const path = new URL(request.url).pathname;
+  if (path === "/api/_site/contact") return handleContact(request, env);
+  return json(404, { ok: false, error: "not_found" });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    const requestPath = new URL(request.url).pathname;
+    const response = requestPath.startsWith("/api/")
+      ? await handleApi(request, env)
+      : await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
