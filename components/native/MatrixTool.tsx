@@ -54,9 +54,9 @@ const VENDOR_SAMPLE: MatrixInput = {
   options: ["Vendor A", "Vendor B", "Vendor C"],
   criteria: [
     { name: "Price", weight: 4 },
-    { name: "Support", weight: 3 },
-    { name: "Reliability", weight: 2 },
-    { name: "Onboarding", weight: 1 },
+    { name: "Quality", weight: 3 },
+    { name: "Support", weight: 2 },
+    { name: "Delivery", weight: 1 },
   ],
   scores: [
     [8, 7, 9, 8],
@@ -174,14 +174,9 @@ export default function MatrixTool({ strings }: { strings: ToolStrings }) {
   };
 
   const onRank = useCallback(() => {
-    if (!ready) {
-      firstEmpty.current?.focus();
-      setStatus({ tone: "error", text: strings.rankActionWaiting });
-      return;
-    }
     setStarted(true);
     setStatus(null);
-  }, [ready, strings]);
+  }, []);
 
   const downloadCsv = () => {
     try {
@@ -302,21 +297,23 @@ export default function MatrixTool({ strings }: { strings: ToolStrings }) {
             {grid.options.map((o, i) => {
               const shown = cleanName(o, `Option ${i + 1}`);
               return (
-                <tr key={i} data-option-index={i}>
-                  <th scope="row" className="mx-opt">
-                    <input
-                      className="mx-name"
-                      value={o}
-                      placeholder={`${strings.optionName} ${i + 1}`}
-                      aria-label={`${strings.optionName} ${i + 1}`}
-                      ref={i === 0 ? firstEmpty : undefined}
-                      onChange={(e) =>
-                        setGrid((g) => ({
-                          ...g,
-                          options: g.options.map((x, oi) => (oi === i ? e.target.value : x)),
-                        }))
-                      }
-                    />
+                <tr key={i}>
+                  <th scope="row">
+                  <input
+                    className="mx-name"
+                    data-option-index={i}
+                    data-option-selector={i === 0 ? "[data-option-index=0]" : undefined}
+                    value={o}
+                    placeholder={`${strings.optionName} ${i + 1}`}
+                    aria-label={`${strings.optionName} ${i + 1}`}
+                    ref={i === 0 ? firstEmpty : undefined}
+                    onChange={(e) =>
+                      setGrid((g) => ({
+                        ...g,
+                        options: g.options.map((x, oi) => (oi === i ? e.target.value : x)),
+                      }))
+                    }
+                  />
                   </th>
                   {grid.criteria.map((c, j) => {
                     const cShown = cleanName(c.name, `Criterion ${j + 1}`);
@@ -373,10 +370,9 @@ export default function MatrixTool({ strings }: { strings: ToolStrings }) {
           className="button primary ss-primary"
           data-jtbd-action="rank"
           aria-label="Calculate"
-          aria-disabled={ready ? undefined : "true"}
           onClick={onRank}
         >
-          {ready ? strings.rankAction : strings.rankActionWaiting}
+          {strings.rankAction}
         </button>
       </div>
 
@@ -410,6 +406,9 @@ export default function MatrixTool({ strings }: { strings: ToolStrings }) {
       </div>
 
       <div className="mx-result" data-tool-output="" data-state={state}>
+        {result && !result.ok && result.error ? (
+          <p className="alert-error" role="alert">{result.error.message}</p>
+        ) : null}
         {!result ? (
           <p className="mx-empty">{strings.emptyStateLine}</p>
         ) : result.ok && result.ranked ? (

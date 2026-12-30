@@ -251,9 +251,45 @@ async function handleContact(request, env) {
   }
 }
 
+// Shipsite analytics events: the browser kit POSTs batches to
+// /api/_site/events. Store each event and acknowledge; storage trouble must
+// never break the page that reported, so any failure answers ok with an
+// honest flag.
+async function handleEvents(request, env) {
+  if (request.method !== "POST") return json(405, { ok: false, error: "method_not_allowed" });
+  let body;
+  try { body = await request.json(); } catch { return json(400, { ok: false, error: "bad_json" }); }
+  // Two shapes arrive: the browser kit's single event {name, path, props, sid}
+  // and a site batch {path, events: [...]}. Accept both.
+  const events = Array.isArray(body?.events) ? body.events
+    : body && typeof body === "object" && body.name ? [body] : [];
+  // An empty payload (a keep-alive beacon) is not an error: acknowledge it.
+  if (!events.length) return json(200, { ok: true, stored: 0 });
+  const path = String(body?.path ?? new URL(request.url).pathname).slice(0, 300);
+  const now = new Date().toISOString();
+  try {
+    if (!env.DB) throw new Error("no DB binding");
+    const statements = [];
+    for (const event of events.slice(0, 50)) {
+      const name = String(event?.name ?? "").slice(0, 100);
+      if (!name) continue;
+      statements.push(env.DB.prepare(
+        `INSERT INTO shipsite_site_events (id, path, name, payload, created_at) VALUES (?, ?, ?, ?, ?)`
+      ).bind("evt_" + crypto.randomUUID().replaceAll("-", "").slice(0, 16), path, name,
+        JSON.stringify(event ?? {}).slice(0, 4000), now));
+    }
+    if (statements.length) await env.DB.batch(statements);
+    return json(200, { ok: true, stored: statements.length });
+  } catch (error) {
+    console.warn("event-store-failed:", error?.message ?? error);
+    return json(200, { ok: true, stored: 0 });
+  }
+}
+
 async function handleApi(request, env) {
   const path = new URL(request.url).pathname;
   if (path === "/api/_site/contact") return handleContact(request, env);
+  if (path === "/api/_site/events") return handleEvents(request, env);
   return json(404, { ok: false, error: "not_found" });
 }
 

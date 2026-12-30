@@ -904,7 +904,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -986,5 +985,12 @@
     "https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap"
   ],
   "ogImage": null,
-  "brandLogo": "/brand/logo.svg"
+  "brandLogo": "/brand/logo.svg",
+  "analyticsTags": {
+    "ga4": "G-NTEFC1CDHX",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "decisionmatrixcalculator.com"
+    }
+  }
 }
